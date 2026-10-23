@@ -31,14 +31,18 @@ There is also an option to select a different image file and replace one of the 
 ## Mounted Images section
 This is a list of currently mounted images from this application. Other applications may have mounted images outside of Floppy Image Mounted and are not tracked in this application. It shows drive letters assigned, the path and file name of the image in use, format information and if the flag is set to mount the image at startup.
 
-There are right-click options available in this list to unmount the image, replace the image with the image selected at the top if it is not the same image, and toggle the mount at startup flag. There is also a button to unmount the image selected in the list.
+There are right-click options available in this list to 
+1) unmount the image
+2) replace the image with the image selected at the top if it is not the same image
+3) toggle the mount at startup flag
+There is also a button to unmount the image selected in the list.
 
 ## Event messages and action buttons
 The lower left displays actions performed by the application and errors that may occur with operations.
 
 The Settings button opens the settings dialog to configure this application, as explained in the Settings part of this document.
 
-The Hide button hides the application window, while the backend program continues to run in the system tray.
+The Hide button hides the application window, while the system tray program continues to run.
 
 The Quit button will exit the application. **NOTE:** If there are any images currently mounted, you are prompted to either unmount all and exit; unmount images not flagged at startup and exit; exit immediately leaving images mounted; or cancel exiting the application.
 
@@ -60,14 +64,14 @@ The Quit button will exit the application. **NOTE:** If there are any images cur
 - **Cancel:** Cancel any changes made in the settings.
 
 ## System Tray Options
-Hovering over the Floppy Image Mounter icon displays the currently mounted drives.
+Hovering over the Floppy Image Mounter icon displays the currently mounted drives. You can click the icon to open the main window.
 
 Right-click the icon provides the following options:
-- Open Window
-- Settings
-- Unmount image
-- Restart as administrator
-- Quit
+- **Open Window:** Opens the main window 
+- **Settings:** Opens the settings window
+- **Unmount image:** Shows the currently mounted images and clicking one unmounts the image
+- **Restart as administrator:** If the application is not currently running as administrator, click to restart with administrator privileges
+- **Quit:** Exit the application. **NOTE:** If there are any images currently mounted, you are prompted to either unmount all and exit; unmount images not flagged at startup and exit; exit immediately leaving images mounted; or cancel exiting the application.
 
 # ADDITIONAL INFORMATION
 When Floppy Image Mounter is started for the first time, there are 2 files created (floppy_mounter.ico and floppy_mounter.log) used by the program. A 3rd file is created when the application stores settings (floppy_mounter.json). Keep these file in place to retain information for future application use.
