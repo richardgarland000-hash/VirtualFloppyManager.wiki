@@ -19,7 +19,7 @@ You have 3 options for selecting a disk image.
 2) Click the down arrow in the dropdown box to select from the last 10 images mounted
 3) Drag an image file from File Explorer onto the dropdown box or the image information box below it
 
-Once an image has been selected, detailed information about the image file will appear in the image information box. This includes any warnings and errors related to the image file you have selected. In some cases, you do have the option to proceed with opening an image file but unintended consequences may result. We are not responsible for damage to image files resulting from misuse of this application.
+Once an image has been selected, detailed information about the image file will appear in the image information box. This includes any warnings and errors related to the image file you have selected. In some cases where there are issues with mounting the image, you do have the option to proceed with opening an image file but unintended consequences may result. We are not responsible for damage to image files resulting from misuse of this application.
 
 ## Mount section
 When you have the image you want selected, select the drive letter you want to assign to the image, mark the "Mount at startup" if you desire the image to be automatically mounted when the application is started, and click the Mount button. ImDisk will be initiated and a successful mounting will appear in the Mounted Images in the lower section of the application. 
