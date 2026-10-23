@@ -16,7 +16,7 @@ Download the [latest version here](https://github.com/richardgarland000-hash/Vir
 ## Disk Image section
 You have 3 options for selecting a disk image.
 1) Click the Browse button to locate an image file
-2) Click the down arrow in the dropdown box to select from the last 10 images selected
+2) Click the down arrow in the dropdown box to select from the last 10 images mounted
 3) Drag an image file from File Explorer onto the dropdown box or the image information box below it
 
 Once an image has been selected, detailed information about the image file will appear in the image information box. This includes any warnings and errors related to the image file you have selected. In some cases, you do have the option to proceed with opening an image file but unintended consequences may result. We are not responsible for damage to image files resulting from misuse of this application.
